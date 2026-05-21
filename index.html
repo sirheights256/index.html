@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Timeless Jewellery256</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:#fff;
+}
+
+/* NAV */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:#111;
+    position:sticky;
+    top:0;
+}
+
+nav h1{
+    color:#d4af37;
+    font-size:24px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+nav a:hover{
+    color:#d4af37;
+}
+
+/* HERO */
+.hero{
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1602173574767-37ac01994b2a') center/cover no-repeat;
+    padding:20px;
+}
+
+.hero h2{
+    font-size:45px;
+    color:#d4af37;
+}
+
+.hero p{
+    margin:15px 0;
+    font-size:18px;
+    color:#ddd;
+}
+
+.btn{
+    padding:12px 25px;
+    background:#d4af37;
+    color:#000;
+    border:none;
+    border-radius:25px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* ABOUT */
+.about{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.about h2{
+    color:#d4af37;
+    margin-bottom:15px;
+}
+
+/* PRODUCTS */
+.products{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.products h2{
+    color:#d4af37;
+    margin-bottom:30px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+    gap:20px;
+    padding:0 20px;
+}
+
+.card{
+    background:#1a1a1a;
+    border-radius:12px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:10px;
+    color:#fff;
+}
+
+.card p{
+    color:#d4af37;
+    padding-bottom:15px;
+}
+
+/* CONTACT */
+.contact{
+    padding:60px 20px;
+    text-align:center;
+    background:#111;
+}
+
+.contact h2{
+    color:#d4af37;
+    margin-bottom:20px;
+}
+
+input, textarea{
+    width:80%;
+    max-width:500px;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+}
+
+textarea{
+    height:120px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+    color:#777;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+    }
+    .hero h2{
+        font-size:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>Timeless Jewellery256</h1>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Order</a>
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <div>
+        <h2>Luxury Jewellery Collection</h2>
+        <p>Elegant rings, necklaces & bracelets made for your beauty</p>
+        <button class="btn">Shop Now</button>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+        We design high-quality handmade jewellery that reflects elegance, beauty, and class.  
+        Perfect for gifts, weddings, and special occasions.
+        
+        For More Information:+256 781 048826
+    </p>
+</section>
+
+<section class="products" id="products">
+    <h2>Our Collection</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed">
+            <h3>Gold Ring</h3>
+            <p>UGX 500,000</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0">
+            <h3>Diamond Necklace</h3>
+            <p>UGX 300,000</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e">
+            <h3>Luxury Bracelet</h3>
+            <p>UGX 120,000</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Place an Order</h2>
+    <p>Send your name, item, and contact below</p>
+
+    <form>
+        <input type="text" placeholder="Your Name"><br>
+        <input type="text" placeholder="Item You Want"><br>
+        <input type="text" placeholder="Phone Number"><br>
+        <textarea placeholder="Message / Order Details"></textarea><br>
+        <button class="btn">Send Order</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Timeless Jewellery | All Rights Reserved
+</footer>
+
+</body>
+</html>
